@@ -1,0 +1,30 @@
+# 依赖
+node_modules/
+python/venv/
+__pycache__/
+*.pyc
+
+# 构建输出
+dist/
+dist-electron/
+*.log
+
+# IDE配置
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 临时文件
+tmp/
+temp/
+*.tmp
+
+# 音频/视频缓存
+*.wav
+*.mp3
+*.mp4
